@@ -1,0 +1,23 @@
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Classical time series models
+statsmodels>=0.14.0
+prophet>=1.1.4
+
+# Deep learning
+torch>=2.0.0
+
+# LLM APIs (optional - only needed for LLM models)
+openai>=1.0.0
+anthropic>=0.18.0
+google-generativeai>=0.3.0
+
+# System monitoring
+psutil>=5.9.0
+
+# Utilities
+scikit-learn>=1.3.0
+

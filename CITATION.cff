@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it."
+authors:
+  - family-names: Babichev
+    given-names: Gleb
+title: "Energy & Performance Benchmark of AI Models for Climate Forecasting"
+version: 1.0.0
+date-released: 2024-11-23
+doi: "10.0000/placeholder"
+url: "https://github.com/gleb-babichev/climate-forecasting-benchmark"
+keywords:
+  - climate forecasting
+  - time series
+  - machine learning
+  - energy efficiency
+  - benchmark
+  - deep learning
+  - large language models
+abstract: "A comprehensive benchmark comparing classical, deep learning, and large language models for climate time series forecasting, evaluating accuracy, computational performance, and energy consumption."
+
